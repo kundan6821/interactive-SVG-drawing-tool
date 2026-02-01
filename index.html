@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SVG Drawing Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SVG Drawing Tool</h1>
+        <div class="toolbar">
+            <input type="color" id="colorPicker" value="#000000">
+            <button id="undoBtn">Undo</button>
+            <button id="clearBtn">Clear</button>
+        </div>
+        <svg id="drawingCanvas" width="800" height="600" viewBox="0 0 800 600">
+        </svg>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
